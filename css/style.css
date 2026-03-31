@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background: #1F1F1F;
+    color: #FFFBF2;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #FFFBF2;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav .active {
+    color: #FF9F43;
+}
+
+.logo {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-left: 10px;
+}
+
+/* Home Page */
+
+.intro h1 {
+    margin-top: 50px;
+    text-align: center;
+    color: #FFFFFF;
+}
+
+.intro p {
+    text-align: center;
+    color: #FFFFFF;
+}
+
+footer {
+    background: #1F1F1F;
+    color: #FFFBF2;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Grid Layout  */
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    padding: 40px;
+}
+
+.card {
+    background: #1E1E1E;
+    color: #FFFFFF;
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #333333;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* Recipe Pages styling  */
+
+.recipe-container {
+    max-width: 800px;
+    margin: 40px auto;
+    background: #1E1E1E;
+    color: #FFFFFF;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.recipe-pic {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    color: #B0B0B0;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #E67E22;
+    color: #FFFBF2;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+/* Responsive Media */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        margin-top: 15px;
+    }
+
+    .recipe-grid {
+        padding: 20px;
+    }
+}
